@@ -35,7 +35,7 @@ Projeyi yerel makinenizde çalıştırmak için şu adımları izleyin:
 
 1. **Depoyu kopyalayın:**
 ```bash
-git clone https://github.com/kullaniciadi/ramazan-rehberi.git
+git clone https://github.com/nuritiras/ramazan_gridview_ap.git
 
 ```
 
@@ -88,6 +88,6 @@ Bu proje **MIT Lisansı** altında lisanslanmıştır. Daha fazla bilgi için `L
 
 **Hazırlayan:** [Adınız Soyadınız]
 
-📧 [E-posta Adresiniz] | [LinkedIn Profiliniz]
+📧 [nuritiras@gmail.com] | [https://www.linkedin.com/in/nuritiras/]
 
 ---
